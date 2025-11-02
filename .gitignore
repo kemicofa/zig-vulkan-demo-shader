@@ -1,0 +1,47 @@
+# Zig build artifacts
+zig-out/
+.zig-cache/
+build/
+build-*/
+
+# Zig test cache
+test-cache/
+
+# Executables and binaries
+*.exe
+*.out
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Coverage or profiling data
+*.profraw
+*.profdata
+*.gcov
+*.gcda
+*.gcno
+
+# Temporary files
+*.tmp
+*.temp
